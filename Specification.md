@@ -18,7 +18,7 @@ peak DC+AC                          : 20 A
 continuous DC+AC                    : 3 A
 accuracy                            : 2 % of reading
 full range resolution               : 0.010 A
-low range resolution                : 0.0001 A
+low range resolution                : 0.001 A
 ```
 
 ## Power
