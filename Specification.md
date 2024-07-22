@@ -5,6 +5,24 @@ resolution                          : 16 bits (15 bits usable)
 sample rate                         : 7812.5 Sa/second
 ```
 
+## Display
+```
+resolution                          : 800 x 480 pixels IPS
+input                               : capacitive touch
+update rate                         : > 70 waveform updates/second, zero blind time
+calculations                        : 1 /second in background
+```
+
+## Services
+```
+operating system                    : Raspberry Pi OS
+software update                     : Wifi
+time service                        : NTP server pool
+remote access                       : SSH terminal
+file transfer                       : Bluetooth
+keyboard                            : Bluetooth
+```
+
 ## Voltage
 ```
 peak                                : 450 V
