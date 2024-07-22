@@ -7,3 +7,5 @@
 
 [Operating instructions](https://github.com/arup-group/pqm-hellebores/wiki/Operating-instructions)
 
+[Specification](https://github.com/arup-group/pqm-hellebores/wiki/Specification)
+
