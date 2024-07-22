@@ -33,7 +33,7 @@ resolution                          : 0.1 V
 ## Current
 ```
 peak                                : 20 A
-continuous                          : 3 A
+continuous                          : 3 A RMS
 accuracy                            : 2 % of reading
 shunt resistance stability          : 50 ppm /degree C
 full range resolution               : 0.010 A
