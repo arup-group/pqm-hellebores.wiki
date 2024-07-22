@@ -1,18 +1,25 @@
 ## ADC
-* 4 channels: el, i (low), i (full), v
-* 16 bits resolution (15 bits usable)
+```
+channels                            : 4
+resolution                          : 16 bits (15 bits usable)
+sample rate                         : 8712.5 Sa/second
+```
 
 ## Voltage
-* 450V peak DC+AC
-* 1.0% of reading
-* 0.1V resolution
+```
+peak DC+AC                          : 450 V
+accuracy                            : 1.0 % of reading
+resolution                          : 0.1 V
+```
 
 ## Current
-* 20A peak DC+AC
-* 3A continuous DC+AC
-* 1.0% of reading
-* 0.010A full range resolution
-* 0.001A low range resolution
+```
+peak DC+AC                          : 20 A
+continuous DC+AC                    : 3 A
+accuracy                            : 1.0 % of reading
+full range resolution               : 0.010 A
+low range resolution                : 0.0001 A
+```
 
 ## Power
 * 650W continuous (230V systems)
