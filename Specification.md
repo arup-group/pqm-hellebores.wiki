@@ -8,7 +8,7 @@ sample rate                         : 8712.5 Sa/second
 ## Voltage
 ```
 peak DC+AC                          : 450 V
-accuracy                            : 1.0 % of reading
+accuracy                            : 1 % of reading
 resolution                          : 0.1 V
 ```
 
@@ -16,7 +16,7 @@ resolution                          : 0.1 V
 ```
 peak DC+AC                          : 20 A
 continuous DC+AC                    : 3 A
-accuracy                            : 2.0 % of reading
+accuracy                            : 2 % of reading
 full range resolution               : 0.010 A
 low range resolution                : 0.0001 A
 ```
@@ -24,7 +24,7 @@ low range resolution                : 0.0001 A
 ## Power
 ```
 continuous (230V systems)           : 650 W
-accuracy                            : 3.0 % of reading
+accuracy                            : 3 % of reading
 resolution                          : 0.1 W
 ```
 
