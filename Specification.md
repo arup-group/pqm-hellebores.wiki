@@ -56,7 +56,7 @@ resolution                          : 0.001 mA
 
 ## Power quality
 ```
-power factor                        : 2 % of reading
+power factor                        : 3 % of reading
 crest factor                        : 2 % of reading
 THD(v)                              : 5 % of reading
 THD(i)                              : 5 % of reading
