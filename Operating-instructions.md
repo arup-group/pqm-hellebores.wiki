@@ -2,8 +2,8 @@
 * Hazardous voltages are present inside including on the measurement PCB. Operate only with cover closed.
 * IEC inlet assembly is fused with 3.15A slow blow HRC fuse. Do not replace with a higher rating.
 * The IEC assembly is secured with compressible adhesive tape. Check the fitment and rectify any loose movement.
-* The power switch is not an isolation device: loads must be physically disconnected to isolate.
-* This research device must be used only by trained and instructed people in a controlled setting. It is NOT suitable for site or field use.
+* The power switch does not isolate the load: loads must be physically disconnected to isolate.
+* This research device must be used only by instructed people in a controlled setting. It is NOT suitable for site or field use.
 * Allow air movement around the device, so that heat can dissipate.
 
 ## Starting
