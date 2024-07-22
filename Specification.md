@@ -2,7 +2,7 @@
 ```
 channels                            : 4
 resolution                          : 16 bits (15 bits usable)
-sample rate                         : 8712.5 Sa/second
+sample rate                         : 7812.5 Sa/second
 ```
 
 ## Voltage
