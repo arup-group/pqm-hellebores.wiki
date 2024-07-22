@@ -1,3 +1,11 @@
+## Safety instructions
+* Hazardous voltages are present inside including on the measurement PCB. Operate only with cover closed.
+* IEC inlet assembly is fused with 3.15A slow blow HRC fuse. Do not replace with a higher rating.
+* The IEC assembly is secured with compressible adhesive tape. Check the fitment and rectify any loose movement.
+* The power switch is not an isolation device: loads must be physically disconnected to isolate.
+* This research device must be used only by trained and instructed people in a controlled setting. It is NOT suitable for site or field use.
+* Allow air movement around the device, so that heat can dissipate.
+
 ## Starting
 Connect input and output IEC leads and apply power. The switch on the box controls output power to the load. After the Raspberry Pi has booted, a launcher should appear on the screen from where you can start the application.
 
@@ -28,10 +36,3 @@ Harmonic magnitudes are displayed as a dimensionless percentage of the RMS volta
 Individual harmonic currents are displayed from h0 (DC) through to h50.
 
 As per harmonic voltage display, the harmonic current magnitudes are displayed as a dimensionless percentage of the RMS current of the load, and the FFT bin selection is automatic.
-
-## Safety instructions
-* Hazardous voltages are present inside including on the measurement PCB. Operate only with cover closed.
-* IEC inlet assembly is fused with 3.15A slow blow HRC fuse. Do not replace with a higher rating.
-* The IEC assembly is secured with compressible adhesive tape. Check the fitment and rectify any loose movement.
-* This research device must be used only by trained and instructed people in a controlled setting. It is NOT suitable for site or field use.
-* Allow air movement around the device, so that heat can dissipate.
