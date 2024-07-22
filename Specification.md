@@ -7,16 +7,17 @@ sample rate                         : 7812.5 Sa/second
 
 ## Voltage
 ```
-peak DC+AC                          : 450 V
+peak                                : 450 V
 accuracy                            : 1 % of reading
 resolution                          : 0.1 V
 ```
 
 ## Current
 ```
-peak DC+AC                          : 20 A
-continuous DC+AC                    : 3 A
+peak                                : 20 A
+continuous                          : 3 A
 accuracy                            : 2 % of reading
+shunt resistance stability          : 50 ppm /degree C
 full range resolution               : 0.010 A
 low range resolution                : 0.001 A
 ```
@@ -30,8 +31,8 @@ resolution                          : 0.1 W
 
 ## Earth leakage
 ```
-range                               : 10 mA
-accuracy                            : 5 % of reading + 0.010 mA
+peak                                : 10 mA
+accuracy                            : 7 % of reading + 0.010 mA
 resolution                          : 0.001 mA
 ```
 
