@@ -50,7 +50,7 @@ resolution                          : 0.1 W
 ## Earth leakage
 ```
 peak                                : 10 mA
-accuracy                            : 7 % of reading + 0.010 mA
+accuracy                            : 5 % of reading + 0.010 mA
 resolution                          : 0.001 mA
 ```
 
@@ -58,7 +58,7 @@ resolution                          : 0.001 mA
 ```
 power factor                        : 2 % of reading
 crest factor                        : 2 % of reading
-THD(v)                              : 3 % of reading
-THD(i)                              : 3 % of reading
-Harmonic coefficients               : 3 % (h0 to h11), 5 % (h12 to h23), 10% (h24+) of reading
+THD(v)                              : 5 % of reading
+THD(i)                              : 5 % of reading
+Harmonic coefficients               : 3 % (h0 to h11), 5 % (h12 to h23), 20% (h24+) of reading
 ```
