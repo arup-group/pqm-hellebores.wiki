@@ -8,12 +8,26 @@
 
 https://github.com/arup-group/pqm-hellebores/
 
+Follow the installation and setup instructions in the README.md file.
+
 ## Operating instructions
 
+### Starting
 Connect input and output IEC leads and apply power. The switch on the box controls output power to the load. After the Raspberry Pi has booted, a launcher should appear on the screen from where you can start the application.
 
+### Waveform capture mode
 The machine will start in a waveform capture and display mode. You can display up to four different time-correlated waveforms: voltage, current, power and earth leakage current. The selection of waveforms and the vertical and horizontal scales are available on the 'Horizontal' and 'Vertical' controls.
 
 If you want to freeze the image on the display, use the 'Start/Stop' button.
 
 To change the waveform alignment/trigger point, use the 'Trigger' button. You can also disable the trigger entirely by selecting 'Free run'.
+
+### Multimeter mode
+Use the 'mode' button to switch to multimeter mode. The software will analyse a 2 second history of sample readings and update the display every 1 second.
+
+Measurements include: RMS voltage, RMS current and RMS earth leakage current, instantaneous power, VAR and VA, power factor, crest factor, total harmonic distortion (V and I), cumulative Wh, VARh and VAh. The multimeter also tracks maximum and minimum extrema of several measurements.
+
+The hardware has two current ranges, 'low' and 'full' range. A warning indication will show on the display if you are in low range. The low range will extend sensitivity at very low levels of load (eg standby power measurements). However if instantaneous current exceeds 0.2A it is liable to be inaccurate.
+
+Multimeter calculations including cumulative measurements continue regardless of the display mode, to allow long term measurements to be made while using other functions. Cumulative measurements and max/min extrema can be cleared using the 'Reset' button.
+ 
