@@ -8,7 +8,7 @@ sample rate                         : 7812.5 Sa/second
 ## Display
 ```
 resolution                          : 800 x 480 pixels IPS
-input                               : capacitive touch
+control                             : capacitive touch
 update rate                         : > 70 waveform updates/second, zero blind time
 calculations                        : 1 /second in background
 ```
