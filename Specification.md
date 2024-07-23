@@ -15,7 +15,7 @@ measurements                            : 1 update/second in background
 
 ## Services
 ```
-operating system                        : Raspberry Pi OS
+operating system                        : Raspberry Pi OS (32 bit Debian 12 'bookworm')
 network                                 : Wifi
 software update                         : OTA Github
 time service                            : NTP server pool
