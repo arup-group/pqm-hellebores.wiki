@@ -1,44 +1,44 @@
 ## ADC
 ```
-channels                            : 4
-resolution                          : 16 bits (15 bits usable)
-sample rate                         : 7812.5 Sa/second simultaneous
+channels                                : 4
+resolution                              : 16 bits (15 bits usable)
+sample rate                             : 7812.5 Sa/second simultaneous
 ```
 
 ## Display
 ```
-resolution                          : 800 x 480 pixels IPS
-control                             : capacitive touch
-update rate                         : > 70 waveform updates/second, zero blind time
-calculations                        : 1 /second in background
+resolution                              : 800 x 480 pixels IPS
+control                                 : capacitive touch
+update rate                             : > 70 waveform updates/second, zero blind time
+calculations                            : 1 /second in background
 ```
 
 ## Services
 ```
-operating system                    : Raspberry Pi OS
-software update                     : Wifi
-time service                        : NTP server pool
-remote access                       : SSH
-measurement log file                : 1 /second in background, CSV format
-file transfer                       : Bluetooth
-keyboard                            : Bluetooth
+operating system                        : Raspberry Pi OS
+software update                         : Wifi
+time service                            : NTP server pool
+remote access                           : SSH
+measurement log file                    : 1 /second in background, CSV format
+file transfer                           : Bluetooth
+keyboard                                : Bluetooth
 ```
 
 ## Voltage
 ```
-peak                                : 450 V
-accuracy                            : 1 % of reading
-resolution                          : 0.1 V
+peak                                    : 450 V
+accuracy                                : 1 % of reading
+resolution                              : 0.1 V
 ```
 
 ## Current
 ```
-peak                                : 20 A
-continuous                          : 3 A RMS
-accuracy                            : 2 % of reading
-shunt resistance stability          : 50 ppm /degree C
-full range resolution               : 0.010 A
-low range resolution                : 0.001 A
+peak                                    : 20 A
+continuous                              : 3 A RMS
+accuracy                                : 2 % of reading
+shunt resistance thermal coefficient    : 50 ppm /degree C
+full range resolution                   : 0.010 A
+low range resolution                    : 0.001 A
 ```
 
 ## Power
