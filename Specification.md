@@ -27,7 +27,7 @@ keyboard                                : Bluetooth
 ## Voltage
 ```
 peak                                    : 450 V
-accuracy                                : 1 % of reading
+accuracy                                : ± 1 % of reading
 resolution                              : 0.1 V
 ```
 
@@ -35,7 +35,7 @@ resolution                              : 0.1 V
 ```
 peak                                    : 20 A
 continuous                              : 3 A RMS
-accuracy                                : 2 % of reading
+accuracy                                : ± 2 % of reading
 shunt resistance thermal coefficient    : 50 ppm /degree C
 full range resolution                   : 0.010 A
 low range resolution                    : 0.001 A
@@ -44,28 +44,28 @@ low range resolution                    : 0.001 A
 ## Power
 ```
 continuous (230V systems)               : 650 W
-accuracy                                : 3 % of reading
+accuracy                                : ± 3 % of reading
 resolution                              : 0.1 W
 ```
 
 ## Earth leakage
 ```
 peak                                    : 10 mA
-accuracy                                : 5 % of reading + 0.010 mA
+accuracy                                : ± 5 % of reading + 0.010 mA
 resolution                              : 0.001 mA
 ```
 
 ## Frequency
 ```
-accuracy                                : 0.01 %
+accuracy                                : ± 0.005 Hz
 resolution                              : 0.01 Hz
 ```
 
 ## Power quality
 ```
-power factor                            : 3 % of reading
-crest factor                            : 2 % of reading
-THD(v)                                  : 5 % of reading
-THD(i)                                  : 5 % of reading
-Harmonic coefficients                   : 3 % (h0 to h11), 5 % (h12 to h23), 20% (h24+) of reading
+power factor                            : ± 3 % of reading
+crest factor                            : ± 2 % of reading
+THD(v)                                  : ± 5 % of reading
+THD(i)                                  : ± 5 % of reading
+Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 20% (h24+) of reading
 ```
