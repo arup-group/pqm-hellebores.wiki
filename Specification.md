@@ -16,7 +16,8 @@ measurements                            : 1 update/second in background
 ## Services
 ```
 operating system                        : Raspberry Pi OS
-software update                         : Wifi
+network                                 : Wifi
+software update                         : OTA Github
 time service                            : NTP server pool
 remote access                           : SSH
 measurement log file                    : 1 update/second, CSV format
