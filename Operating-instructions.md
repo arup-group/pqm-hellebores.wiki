@@ -7,7 +7,7 @@
 * Allow air movement around the device, so that heat can dissipate.
 
 ## Starting
-Connect input and output IEC leads and apply power. The switch on the box controls output power to the load. After the Raspberry Pi has booted, a launcher should appear on the screen from where you can start the application.
+Connect input and output IEC leads and apply power. The switch on the box controls output power to the load. After the Raspberry Pi has booted, a launcher should appear on the screen from where you can start the application. Alternatively, find the software under the 'Other' menu category.
 
 ## Display modes
 
