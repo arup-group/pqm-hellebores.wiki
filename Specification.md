@@ -18,7 +18,8 @@ calculations                        : 1 /second in background
 operating system                    : Raspberry Pi OS
 software update                     : Wifi
 time service                        : NTP server pool
-remote access                       : SSH terminal
+remote access                       : SSH
+measurement log file                : 1 /second in background, CSV format
 file transfer                       : Bluetooth
 keyboard                            : Bluetooth
 ```
@@ -52,6 +53,12 @@ resolution                          : 0.1 W
 peak                                : 10 mA
 accuracy                            : 5 % of reading + 0.010 mA
 resolution                          : 0.001 mA
+```
+
+## Frequency
+```
+accuracy                            : 0.01 %
+resolution                          : 0.01 Hz
 ```
 
 ## Power quality
