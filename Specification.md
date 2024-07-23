@@ -41,11 +41,11 @@ full range resolution                   : 0.010 A
 low range resolution                    : 0.001 A
 ```
 
-## Power
+## Power, VAR and VA
 ```
-continuous (230V systems)               : 650 W
+continuous (230V systems)               : 650 VA
 accuracy                                : ± 3 % of reading
-resolution                              : 0.1 W
+resolution                              : 0.1 VA
 ```
 
 ## Earth leakage
