@@ -6,8 +6,10 @@
 * This research device must be used only by instructed people in a controlled setting. It is NOT suitable for site or field use.
 * Allow air movement around the device, so that heat can dissipate.
 
-## Starting
+## Starting and stopping
 Connect input and output IEC leads and apply power. The switch on the box controls output power to the load. After the Raspberry Pi has booted, a launcher should appear on the screen from where you can start the application. Alternatively, find the software under the 'Other' menu category.
+
+Shut down the Raspberry Pi from within the application ('Options') menu, the launcher or the Raspberry Pi menu. To avoid SD card corruption, wait for the green LED to stop flashing on the rear of the Raspberry Pi, approximately 5 seconds after the screen goes dark. Switch off the power at the socket outlet.
 
 ## Display modes
 
