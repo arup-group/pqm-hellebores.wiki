@@ -10,7 +10,7 @@ sample rate                             : 7812.5 Sa/second simultaneous
 resolution                              : 800 x 480 pixels IPS
 control                                 : capacitive touch
 update rate                             : up to 70 waveform updates/second, zero blind time
-calculations                            : 1 update/second in background
+measurements                            : 1 update/second in background
 ```
 
 ## Services
