@@ -45,6 +45,8 @@ Measurements of selected multimeter readings are automatically cached in a `.csv
 
 The measurement log file is stored in RAMdisk and is not preserved during power down or through a re-boot.
 
+Measurement entries do include a timestamp in RFC3339 format. However, the timestamp correctness depends on the device being network connected and able to access a NTP server to set the clock.
+
 New readings are appended at an interval of 1 second.
 
 Measurement accuracy can be affected by the interactive selection of 'full range' or 'low range' current measurement modes. For the majority of logging use-cases, make sure you are in full range mode, to avoid saturation.
