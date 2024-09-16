@@ -47,10 +47,10 @@ New readings are appended at an interval of 1 second.
 
 Measurement accuracy can be affected by the interactive selection of 'full range' or 'low range' current measurement modes. For the majority of logging use-cases, make sure you are in full range mode, to avoid saturation.
 
-If the device is on wifi and you know the IP address, you can retrieve the log file(s) as follows:
+If the device is on wifi and you know the IP address, you can retrieve the measurement log file(s) as follows (Mac, Linux, WSL):
 
 ```
-scp pi@12.34.56.78:/run/shm/pqm-hellebores/pqm*csv
+scp pi@12.34.56.78:/run/shm/pqm-hellebores/pqm*csv .
 ```
 
 Alternatively transfer the file via Bluetooth file transfer.
