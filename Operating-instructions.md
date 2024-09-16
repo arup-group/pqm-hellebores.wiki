@@ -43,6 +43,8 @@ As per harmonic voltage display, the harmonic current magnitudes are displayed a
 
 Measurements of selected multimeter readings are automatically cached in a `.csv` file whenever the instrument software is running. The filename includes a number based on the process ID (PID) of the CSV generating program.
 
+The measurement log file is stored in RAMdisk and is not preserved during power down or through a re-boot.
+
 New readings are appended at an interval of 1 second.
 
 Measurement accuracy can be affected by the interactive selection of 'full range' or 'low range' current measurement modes. For the majority of logging use-cases, make sure you are in full range mode, to avoid saturation.
