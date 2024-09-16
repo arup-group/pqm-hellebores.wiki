@@ -38,3 +38,21 @@ Harmonic magnitudes are displayed as a dimensionless percentage of the RMS volta
 Individual harmonic currents are displayed from h0 (DC) through to h50.
 
 As per harmonic voltage display, the harmonic current magnitudes are displayed as a dimensionless percentage of the RMS current of the load, and the FFT bin selection is automatic.
+
+## Measurement logging
+
+Measurements of selected multimeter readings are automatically cached in a `.csv` file whenever the instrument software is running. The filename includes a number based on the process ID (PID) of the CSV generating program.
+
+New readings are appended at an interval of 1 second.
+
+Measurement accuracy can be affected by the interactive selection of 'full range' or 'low range' current measurement modes. For the majority of logging use-cases, make sure you are in full range mode, to avoid saturation.
+
+If the device is on wifi and you know the IP address, you can retrieve the log file(s) as follows:
+
+```
+scp pi@12.34.56.78:/run/shm/pqm-hellebores/pqm*csv
+```
+
+Alternatively transfer the file via Bluetooth file transfer.
+
+
