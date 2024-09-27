@@ -1,8 +1,8 @@
 ## Safety instructions
 * Hazardous voltage is present inside including the measurement PCB. Operate only with cover closed.
 * IEC inlet assembly is fused with 3.15A slow blow HRC fuse. Do not replace with a higher rating.
-* The IEC assembly is secured with compressible adhesive tape. Check the fitment and rectify any loose movement.
-* The power switch does not isolate the load: loads must be physically disconnected to isolate.
+* The IEC assembly is secured with compressible adhesive tape. This is subject to pull-out forces so check the fitment. If there is any loose movement at all, do not use the equipment until this is rectified with new or additional compressible tape.
+* The power switch does not isolate the load and in fact the switch contact is bridged with an RC snubber for EMI control: loads must therefore be **physically disconnected** to isolate.
 * This research device must be used only by instructed people in a controlled setting. It is NOT suitable for site or field use.
 * Allow air movement around the device, so that heat can dissipate.
 
@@ -11,7 +11,7 @@ Connect input and output IEC leads and apply power. The switch on the box contro
 
 Shut down the Raspberry Pi from within the application ('Options') menu, the launcher or the Raspberry Pi menu. To avoid SD card corruption, wait for the green LED to stop flashing on the rear of the Raspberry Pi, approximately 5 seconds after the screen goes dark. Switch off the power at the socket outlet.
 
-## Display modes
+## Operating modes
 
 ### Waveform mode
 The machine will start in a waveform capture and display mode. You can display up to four different time-correlated waveforms: voltage, current, power and earth leakage current. The selection of waveforms and the vertical and horizontal scales are available on the 'Horizontal' and 'Vertical' controls.
@@ -59,4 +59,15 @@ scp pi@12.34.56.78:/run/shm/pqm-hellebores/*csv .
 
 Your computer has to be on the same wifi network as the power quality monitor. Alternatively transfer the file via Bluetooth file transfer.
 
+## Remote access
+
+You can connect remotely to a shell on the machine using SSH.
+
+```
+ssh pi@12.34.56.78
+```
+
+You'll need to know the IP address of the device and password.
+
+You can also view the display remotely using VNC. Again, you'll need to know the IP address and password to make a connection. For best performance (ie frame rate), try setting picture quality to 'medium' and encryption to 'prefer off'.
 
