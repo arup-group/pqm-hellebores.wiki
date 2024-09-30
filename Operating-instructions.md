@@ -1,6 +1,6 @@
 ## ⚠ Safety instructions
 * Hazardous voltage is present inside including the measurement PCB. Operate only with cover closed.
-* IEC inlet assembly is fused with 3.15A slow blow HRC fuse. Do not replace with a higher rating.
+* Maximum continuous load is 650W (230V). IEC inlet assembly is fused with 3.15A slow blow HRC fuse. Do not replace with a higher rating.
 * The IEC assembly is secured with compressible adhesive tape. This is subject to pull-out forces so check the fitment. If there is any loose movement at all, do not use the equipment until this is rectified with new or additional compressible tape.
 * The power switch does not isolate the load and in fact the switch contact is bridged with an RC snubber for EMI control: loads must therefore be **physically disconnected** to isolate.
 * This research device must be used only by instructed people in a controlled setting. It is NOT suitable for site or field use.
