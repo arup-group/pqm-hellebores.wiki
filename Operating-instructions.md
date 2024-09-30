@@ -1,4 +1,4 @@
-## Safety instructions
+## ⚠ Safety instructions
 * Hazardous voltage is present inside including the measurement PCB. Operate only with cover closed.
 * IEC inlet assembly is fused with 3.15A slow blow HRC fuse. Do not replace with a higher rating.
 * The IEC assembly is secured with compressible adhesive tape. This is subject to pull-out forces so check the fitment. If there is any loose movement at all, do not use the equipment until this is rectified with new or additional compressible tape.
