@@ -19,7 +19,7 @@ operating system                        : Raspberry Pi OS (32 bit Debian 12 'boo
 network                                 : Wifi
 software update                         : OTA Github
 time service                            : NTP server pool
-remote access                           : SSH
+remote access                           : SSH, VNC
 measurement log file                    : 1 update/second, CSV format
 file transfer                           : Bluetooth
 keyboard                                : Bluetooth
