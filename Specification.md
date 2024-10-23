@@ -21,7 +21,7 @@ software update                         : OTA Github
 time service                            : NTP server pool
 remote access                           : SSH, VNC
 measurement log file                    : 1 update/second, CSV format
-file transfer                           : Bluetooth
+file transfer                           : Wifi+SCP, Bluetooth
 keyboard                                : Bluetooth
 ```
 
