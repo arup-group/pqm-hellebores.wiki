@@ -2,7 +2,7 @@
 ```
 channels                                : 4
 resolution                              : 16 bits (15 bits usable)
-sample rate                             : 7812.5 Sa/second simultaneous
+sample rate                             : 7812.5 Sa/second synchronous all channels
 ```
 
 ## Display
