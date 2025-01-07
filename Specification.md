@@ -65,11 +65,11 @@ resolution                              : 0.01 Hz
 ```
 
 ## Power quality
-Power quality measurements are valid for RMS currents in the range 0.2-3.0 A (full range) and 0.005-0.2 A (low range).
 ```
 power factor                            : ± 3 % of reading
 crest factor                            : ± 2 % of reading
 THD(v)                                  : ± 5 % of reading
 THD(i)                                  : ± 5 % of reading
 Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 20% (h24+) of reading
+NB Power quality measurements are valid for RMS currents in the range 0.2-3.0 A (full range) and 0.005-0.2 A (low range).
 ```
