@@ -22,7 +22,7 @@ time service                            : NTP server pool
 remote access                           : SSH, VNC
 measurement log file                    : 1 update/second, CSV format
 file transfer                           : Wifi+SCP, Bluetooth
-keyboard                                : Bluetooth
+keyboard                                : Virtual on-screen, Bluetooth
 ```
 
 ## Voltage
@@ -34,25 +34,27 @@ resolution                              : 0.1 V
 
 ## Current
 ```
-peak                                    : 20 A
 continuous                              : 3 A RMS
-accuracy                                : ± 2 % of reading
+peak (full range)                       : 20 A
+peak (low range)                        : 0.4 A
+accuracy (full range)                   : ± 2 % of reading + 0.010 A
+accuracy (low range)                    : ± 2 % of reading + 0.001 A
+resolution                              : 0.001 A
 shunt resistance thermal coefficient    : 50 ppm /degree C
-full range resolution                   : 0.010 A
-low range resolution                    : 0.001 A
 ```
 
 ## Power, VAR and VA
 ```
 continuous (230V systems)               : 650 VA
-accuracy                                : ± 3 % of reading
-resolution                              : 0.1 VA
+accuracy (full range)                   : ± 3 % of reading + 0.20 VA
+accuracy (low range)                    : ± 3 % of reading + 0.01 VA
+resolution                              : 0.01 VA
 ```
 
 ## Earth leakage
 ```
 peak                                    : 10 mA
-accuracy                                : ± 5 % of reading + 0.010 mA
+accuracy                                : ± 5 % of reading + 0.020 mA
 resolution                              : 0.001 mA
 ```
 
@@ -63,6 +65,7 @@ resolution                              : 0.01 Hz
 ```
 
 ## Power quality
+Power quality measurements are valid for RMS currents in the range 0.2-3.0 A (full range) and 0.005-0.2 A (low range).
 ```
 power factor                            : ± 3 % of reading
 crest factor                            : ± 2 % of reading
