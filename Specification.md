@@ -75,4 +75,4 @@ Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 
 Notes:
 
 1. Power quality (current) measurements are valid for RMS currents in the range 0.2-3.0 A (full range) and 0.005-0.2 A (low range).
-2. Earth leakage current measurements are calibrated for steady state conditions and the passive filter components normally encountered in a device-under-test. To protect the meter, transient and high frequency components of earth leakage currents are suppressed with an in-line filter. Consequently transient capture of earth-leakage current is *not representative* of typical field conditions.
+2. Earth leakage current measurements are calibrated for steady state conditions and the passive filter components normally encountered in a device-under-test. To protect the meter, transient and high frequency components of earth leakage currents are suppressed with an in-line filter. Consequently transient capture of earth-leakage current is _not representative_ of typical field conditions.
