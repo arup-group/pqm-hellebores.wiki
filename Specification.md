@@ -21,8 +21,8 @@ software update                         : OTA Github
 time service                            : NTP server pool
 remote access                           : SSH, VNC
 measurement log file                    : 1 update/second, CSV format
-file transfer                           : Wifi+SCP, Bluetooth
-keyboard                                : Virtual on-screen, Bluetooth
+file transfer                           : Wifi+SCP or Bluetooth
+keyboard                                : Virtual on-screen or Bluetooth
 ```
 
 ## Voltage
@@ -77,5 +77,5 @@ Notes:
 1. Power quality (current) measurements are valid for RMS currents in the range 0.2-3.0 A (full range) and 0.005-0.2 A (low range).
 2. There is a small offset current and apparent power due to noise in the current measurement channel. When taking low power measurements, this error can be minimised by using the 'low range' setting.
 3. Earth leakage current measurements are calibrated for steady state conditions and the passive filter components normally encountered in a device-under-test. To protect the meter, transient and high frequency components of earth leakage currents are suppressed with an in-line filter. Consequently transient capture of earth-leakage current is **not representative** of typical field conditions.
-4. There is a small offset earth leakage measurement due to stray effects in the measurement circuit and earth leakage due to cable capacitance. The offset measurement can be observed by unplugging the device-under-test.
+4. There is a small offset earth leakage measurement due to stray effects in the measurement circuit and earth leakage due to cable capacitance. The offset measurement can be found by unplugging the device-under-test.
 5. The single-pole power switch on the power quality meter is suppressed with a snubber. The snubber passes a small amount of current: to isolate the device-under-test, you must unplug it.
