@@ -19,7 +19,7 @@ The meter will start in a waveform capture and display mode. You can display up 
 
 If you want to freeze the image on the display, use the 'Start/Stop' control.
 
-To change the waveform alignment/trigger point, use the 'Trigger' control. You can disable the trigger entirely by selecting 'Free run': successive waveform updates will be displayed with no synchronisation. On 50Hz systems you will be able to directly observe drift of network frequency: at 50Hz exactly the display will be steady, otherwise waveform updates will drift either leftwards (frequency high) or rightwards (frequency low).
+To change the waveform alignment/trigger point, use the 'Trigger' control. You can disable the trigger entirely by selecting 'Free run': successive waveform updates will be displayed with no synchronisation. On 50Hz systems you will be able to directly observe drift of network frequency: at 50Hz exactly the display will be steady, otherwise waveform updates will process either leftwards (frequency high) or rightwards (frequency low).
 
 'Inrush' mode is also available on the trigger menu, this will automatically stop the capture when a current threshold is reached, thus allowing inrush events (power switch-on) to be observed.
 
