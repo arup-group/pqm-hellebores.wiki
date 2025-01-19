@@ -33,12 +33,12 @@ Multimeter calculations including cumulative measurements continue regardless of
 ### Harmonic voltage mode
 Individual harmonic voltages are displayed from h0 (DC) through to h50. The software will analyse a 1 second buffer of sample readings and update the display every 1 second.
 
-Harmonic magnitudes are displayed as a dimensionless percentage of the RMS voltage of the system. In the internal FFT analysis, harmonic frequency bins are approximately 1 Hz wide. The appropriate bin for each harmonic frequency is determined dynamically based on the measured fundamental frequency of the system.
+Harmonic magnitudes are displayed as a percentage of the RMS voltage of the system. In the internal FFT analysis, harmonic frequency bins are approximately 1 Hz wide. The appropriate bin for each harmonic frequency is determined dynamically based on the measured fundamental frequency of the system.
 
 ### Harmonic current mode
 Individual harmonic currents are displayed from h0 (DC) through to h50.
 
-As per harmonic voltage display, the harmonic current magnitudes are displayed as a dimensionless percentage of the RMS current of the load, and the FFT bin selection is automatic.
+As per harmonic voltage display, the harmonic current magnitudes are displayed as a percentage of the RMS current of the load, and the FFT bin selection is automatic.
 
 ## Measurement logging
 
