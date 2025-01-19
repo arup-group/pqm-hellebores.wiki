@@ -15,11 +15,13 @@ Shut down the Raspberry Pi from within the application ('Options') menu, the lau
 ## Operating modes
 
 ### Waveform mode
-The machine will start in a waveform capture and display mode. You can display up to four different time-correlated waveforms: voltage, current, power and earth leakage current. The selection of waveforms and the vertical and horizontal scales are available on the 'Horizontal' and 'Vertical' controls.
+The meter will start in a waveform capture and display mode. You can display up to four different time-correlated waveforms: voltage, current, power and earth leakage current. The on/off selection of waveforms and the vertical and horizontal scales are available on the 'Vertical' and 'Horizontal' controls.
 
-If you want to freeze the image on the display, use the 'Start/Stop' button.
+If you want to freeze the image on the display, use the 'Start/Stop' control.
 
-To change the waveform alignment/trigger point, use the 'Trigger' button. You can also disable the trigger entirely by selecting 'Free run'.
+To change the waveform alignment/trigger point, use the 'Trigger' control. You can disable the trigger entirely by selecting 'Free run': successive waveform updates will be displayed with no synchronisation. On 50Hz systems you will be able to directly observe drift of network frequency: at 50Hz exactly the display will be steady, otherwise waveform updates will drift either leftwards (frequency high) or rightwards (frequency low).
+
+'Inrush' mode is also available on the trigger menu, this will automatically stop the capture when a current threshold is reached, thus allowing inrush events (power switch-on) to be observed.
 
 ### Multimeter mode
 Use the 'mode' button to switch to multimeter mode. The software will analyse a 2 second buffer of sample readings and update the display every 1 second.
