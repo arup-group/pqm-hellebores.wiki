@@ -26,7 +26,7 @@ Use the 'mode' button to switch to multimeter mode. The software will analyse a 
 
 Measurements include: RMS voltage, RMS current and RMS earth leakage current, instantaneous power, VAR and VA, power factor, crest factor, total harmonic distortion (V and I), cumulative Wh, VARh and VAh. The multimeter also tracks maximum and minimum extrema of several measurements.
 
-The hardware has two current ranges, 'low' and 'full' range. A warning indication will show on the display if you are in low range. The low range will provide enhanced resolution at very low levels of load, which can be useful for quiescent/standby power measurements. However if instantaneous current exceeds 0.2A then the ADC channel and protection circuit is liable to saturate. The 'full' range should therefore be used for the majority of measurements.
+The hardware has two current ranges, 'low' and 'full' range. A warning indication will show on the display if you are in low range. The low range will provide enhanced resolution at very low levels of load, which can be useful for quiescent/standby power measurements. However if instantaneous current exceeds 0.4A then the ADC channel and protection circuit will saturate. The 'full' range should therefore be used for the majority of measurements.
 
 Multimeter calculations including cumulative measurements continue regardless of the display mode, to allow long term measurements to be made while using other functions. Cumulative measurements and max/min extrema can be cleared using the 'Reset' button.
 
@@ -52,23 +52,23 @@ New readings are appended at an interval of 1 second.
 
 Measurement accuracy can be affected by the interactive selection of 'full range' or 'low range' current measurement modes. For the majority of logging use-cases, make sure you are in full range mode, to avoid saturation.
 
-If the device is on wifi and you know the IP address, you can retrieve the measurement log file(s) into a command shell as follows (scp is available on Windows, Mac, Linux, WSL):
+If the meter is attached to wifi and you know the IP address, you can retrieve the measurement log file(s) into a command shell as follows (scp is available on Windows, Mac, Linux, WSL):
 
 ```
 scp pi@12.34.56.78:/run/shm/pqm-hellebores/*csv .
 ```
 
-Your computer has to be on the same wifi network as the power quality monitor. Alternatively transfer the file via Bluetooth file transfer.
+Your computer has to be on the same wifi network as the power quality meter. Alternatively transfer the file via Bluetooth file transfer.
 
 ## Remote access
 
-You can connect remotely to a shell on the machine using SSH.
+You can connect remotely to a shell on the Raspberry Pi using SSH.
 
 ```
 ssh pi@12.34.56.78
 ```
 
-You'll need to know the IP address of the device and password.
+You'll need to read the IP address from the launch screen and enter the password for the pi user at the prompt.
 
 You can also view the display remotely using VNC. Again, you'll need to know the IP address and password to make a connection. For best performance (ie frame rate), try setting picture quality to 'medium' and encryption to 'prefer off'.
 
