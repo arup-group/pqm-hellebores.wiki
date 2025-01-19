@@ -58,7 +58,7 @@ If the meter is attached to wifi and you know the IP address, you can retrieve t
 scp pi@12.34.56.78:/run/shm/pqm-hellebores/*csv .
 ```
 
-Your computer has to be on the same wifi network as the power quality meter. Alternatively transfer the file via Bluetooth file transfer.
+Your computer has to be on the same wifi network as the power quality meter. You must include the space and the 'dot' (this is the destination, the current working directory). Alternatively transfer the file via Bluetooth file transfer.
 
 ## Remote access
 
