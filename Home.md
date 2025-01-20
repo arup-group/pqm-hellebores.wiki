@@ -3,9 +3,8 @@
 # Power quality meter wiki
 
 ## Index
-[Software setup](https://github.com/arup-group/pqm-hellebores)
-
 [Operating instructions](https://github.com/arup-group/pqm-hellebores/wiki/Operating-instructions)
 
 [Specification](https://github.com/arup-group/pqm-hellebores/wiki/Specification)
 
+[Software setup](https://github.com/arup-group/pqm-hellebores)
