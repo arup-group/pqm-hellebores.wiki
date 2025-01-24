@@ -30,7 +30,7 @@ Measurements include: RMS voltage, RMS current and RMS earth leakage current, in
 
 The hardware has two current ranges, 'low' and 'full' range. A warning indication will show on the display if you are in low range. The low range will provide enhanced resolution at very low levels of load, which can be useful for quiescent/standby power measurements. However if instantaneous current exceeds 0.4A then the ADC channel and protection circuit will saturate. The 'full' range should therefore be used for the majority of measurements.
 
-Multimeter calculations including cumulative measurements continue regardless of the display mode, to allow long term measurements to be made while using other functions. Cumulative measurements and max/min extrema can be cleared using the 'Reset' button.
+Multimeter calculations including cumulative measurements continue regardless of the display mode, to allow long term measurements to be made while using other functions. Cumulative measurements and max/min extrema can be cleared using controls on the 'Clear' button.
 
 ### Harmonic voltage mode
 Individual harmonic voltages are displayed from h0 (DC) through to h50. The software will analyse a 1 second buffer of sample readings and update the display every 1 second.
