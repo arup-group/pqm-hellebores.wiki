@@ -44,7 +44,7 @@ As per harmonic voltage display, the harmonic current magnitudes are displayed a
 
 ## Measurement logging
 
-Measurements of selected multimeter readings are automatically cached in a `.csv` file whenever the instrument software is running. The filename includes a number based on the process ID (PID) of the CSV generating program.
+Measurements of selected multimeter readings are automatically cached in a `.csv` file whenever the power quality meter software is running. The filename includes a number based on the process ID (PID) of the CSV generating program.
 
 The measurement log file is stored in RAMdisk and is not preserved during power down or through a re-boot.
 
