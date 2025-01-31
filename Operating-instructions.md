@@ -19,18 +19,20 @@ The meter will start in a waveform capture and display mode. You can display up 
 
 If you want to freeze the image on the display, use the 'Start/Stop' control.
 
-To change the waveform alignment/trigger point, use the 'Trigger' control. You can disable the trigger entirely by selecting 'Free run': successive waveform updates will be displayed with no synchronisation. On 50Hz systems you will be able to directly observe drift of network frequency: at 50Hz exactly the display will be steady, otherwise waveform updates will process either leftwards (frequency high) or rightwards (frequency low).
+To change the waveform alignment/trigger point, use the 'Trigger' control.
 
-'Inrush' mode is also available on the trigger menu, this will automatically stop the capture when a current threshold is reached, thus allowing inrush events (power switch-on) to be observed.
+You can disable the trigger entirely by selecting 'Free run': successive waveform updates will be displayed with no synchronisation. When the time axis is a multiple of mains cycle periods, you can directly observe drift of network frequency: at exact frequency the display will be steady, otherwise the waveform will appear to process either leftwards (frequency high) or rightwards (frequency low).
+
+In 'Inrush' mode the meter will automatically stop when a current threshold is reached, thus allowing inrush events (power switch-on) to be observed.
 
 ### Multimeter mode
 Use the 'mode' button to switch to multimeter mode. The software will analyse a 2 second buffer of sample readings and update the display every 1 second.
 
-Measurements include: RMS voltage, RMS current and RMS earth leakage current, instantaneous power, VAR and VA, power factor, crest factor, total harmonic distortion (V and I), cumulative Wh, VARh and VAh. The multimeter also tracks maximum and minimum extrema of several measurements.
+Measurements include: RMS voltage, RMS current and RMS earth leakage current, instantaneous power, VAR and VA, power factor, crest factor, total harmonic distortion (V and I), frequency, cumulative Wh, VARh and VAh. The multimeter also tracks maximum and minimum extrema of several measurements.
 
-The hardware has two current ranges, 'low' and 'full' range. A warning indication will show on the display if you are in low range. The low range will provide enhanced resolution at very low levels of load, which can be useful for quiescent/standby power measurements. However if instantaneous current exceeds 0.4A then the ADC channel and protection circuit will saturate. The 'full' range should therefore be used for the majority of measurements.
+The hardware has two current ranges, 'low' and 'full' range. A warning indication will show up if you are in low range. The low range provides better resolution at very low levels of load, which can be useful for quiescent/standby power measurements. However if instantaneous current exceeds 0.4A then the ADC channel will saturate. The 'full' range should therefore be used for the majority of measurements.
 
-Multimeter calculations including cumulative measurements continue regardless of the display mode, to allow long term measurements to be made while using other functions. Cumulative measurements and max/min extrema can be cleared using controls on the 'Clear' button.
+Multimeter calculations including cumulative measurements continue regardless of the display mode. Cumulative measurements and max/min extrema can be cleared using controls on the 'Clear' button.
 
 ### Harmonic voltage mode
 Individual harmonic voltages are displayed from h0 (DC) through to h50. The software will analyse a 1 second buffer of sample readings and update the display every 1 second.
@@ -42,25 +44,23 @@ Individual harmonic currents are displayed from h0 (DC) through to h50.
 
 As per harmonic voltage display, the harmonic current magnitudes are displayed as a percentage of the RMS current of the load, and the FFT bin selection is automatic.
 
-## Measurement logging
+## Logging
 
-Measurements of selected multimeter readings are automatically cached in a `.csv` file whenever the power quality meter software is running. The filename includes a number based on the process ID (PID) of the CSV generating program.
+Measurements are cached in a `.csv` file whenever the power quality meter software is running. The filename includes a number based on the process ID (PID) of the CSV generating program.
 
 The measurement log file is stored in RAMdisk and is not preserved during power down or through a re-boot.
 
-Measurement entries do include a timestamp for each row. However, the timestamp correctness depends on the device being network connected and able to access a NTP server to set the clock.
-
-New readings are appended at an interval of 1 second.
+Timestamp correctness depends on the device being network connected and able to access a NTP server to set the clock. New readings are appended to the file at 1 second intervals.
 
 Measurement accuracy can be affected by the interactive selection of 'full range' or 'low range' current measurement modes. For the majority of logging use-cases, make sure you are in full range mode, to avoid saturation.
 
-If the meter is attached to wifi and you know the IP address, you can retrieve the measurement log file(s) into a command shell as follows (scp is available on Windows, Mac, Linux, WSL):
+If the meter is attached to wifi and you know the IP address, you can copy the measurement log file(s) to your computer as follows (scp is available on Windows, Mac, Linux, WSL):
 
 ```
 scp pi@12.34.56.78:/run/shm/pqm-hellebores/*csv .
 ```
 
-Your computer has to be on the same wifi network as the power quality meter. You must include the space and the 'dot' (this is the destination, the current working directory). Alternatively transfer the file via Bluetooth file transfer.
+Your computer has to be on the same wifi network as the meter. You must include the space and the 'dot' (this is the destination, the current working directory). Alternatively transfer the file via Bluetooth file transfer.
 
 ## Remote access
 
@@ -72,5 +72,5 @@ ssh pi@12.34.56.78
 
 You'll need to read the IP address from the launch screen and enter the password for the pi user at the prompt.
 
-You can also view the display remotely using VNC. Again, you'll need to know the IP address and password to make a connection. For best performance (ie frame rate), try setting picture quality to 'medium' and encryption to 'prefer off'.
+You can also view the display remotely using VNC. For best performance (ie frame rate), try setting picture quality to 'medium' and encryption to 'prefer off'.
 
