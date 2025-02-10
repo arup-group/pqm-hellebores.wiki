@@ -74,7 +74,7 @@ Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 
 ```
 Notes:
 
-1. Power quality (current) measurements are valid where device-under-test has peak instantaneous current in the range 0.2-10.0 A (full range) and 0.02-0.4 A (low range).
+1. Power quality (current) measurements are valid where device-under-test has peak instantaneous current in the range 0.2-10.0 A (full range) or 0.02-0.4 A (low range).
 2. There is a small offset current and apparent power due to noise in the current measurement channel. When taking measurements of low power devices, this error can be minimised by using the 'low range' setting.
 3. The shunt resistors, by-pass diodes and NTC thermistor are wired in series with the load and introduce some ‘voltage drop’ at the device-under-test. This is allowed for in a wider error band for power measurement. 
 4. There is an offset earth leakage current due to stray effects in the measurement circuit and capacitance in the measurement cable. The offset current can be found by unplugging the device-under-test.
