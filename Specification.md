@@ -74,8 +74,9 @@ Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 
 ```
 Notes:
 
-1. Power quality (current) measurements are valid for RMS currents in the range 0.2-3.0 A (full range) and 0.005-0.2 A (low range).
-2. There is a small offset current and apparent power due to noise in the current measurement channel. For low power measurements, this error can be minimised by using the 'low range' setting.
-3. To protect the meter, transient components of earth leakage currents are suppressed with a common mode filter. Consequently transient capture of earth-leakage current is **not representative** of typical field conditions.
-4. There is an offset earth leakage measurement due to capacitance in the meter and cable. The offset measurement can be found by unplugging the device-under-test.
-5. The power switch on the meter is suppressed with an RC snubber which passes a small amount of current: to isolate the device-under-test, you must unplug it.
+1. Power quality (current) measurements are valid where device-under-test has peak instantaneous current in the range 0.2-10.0 A (full range) and 0.02-0.4 A (low range).
+2. There is a small offset current and apparent power due to noise in the current measurement channel. When taking measurements of low power devices, this error can be minimised by using the 'low range' setting.
+3. The shunt resistors, by-pass diodes and NTC thermistor are wired in series with the load and introduce some ‘voltage drop’ at the device-under-test. This is allowed for in a wider error band for power measurement. 
+4. There is an offset earth leakage current due to stray effects in the measurement circuit and capacitance in the measurement cable. The offset current can be found by unplugging the device-under-test.
+5. The NTC thermistor controls peak inrush current to protect the meter. A transient capture can provide insight into the inrush event, but note that in the field the peak current will be higher and the duration shorter. In addition, transient and high frequency components of earth leakage current are electrically suppressed with a ferrite core.
+6. The single-pole load switch on the meter is suppressed with an RC snubber. The snubber passes a small amount of current: to fully isolate the device-under-test, you must unplug it.
