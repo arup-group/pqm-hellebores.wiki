@@ -46,8 +46,8 @@ shunt resistance thermal coefficient    : 50 ppm /degree C
 ## Power, VAR and VA
 ```
 continuous (230V systems)               : 650 VA
-accuracy (full range)                   : -1 % / +4 % of reading + 0.20 VA
-accuracy (low range)                    : -1 % / +4 % of reading + 0.01 VA
+accuracy (full range)                   : -4 % / +1 % of reading + 0.20 VA
+accuracy (low range)                    : -4 % / +1 % of reading + 0.01 VA
 resolution                              : 0.01 VA
 ```
 
