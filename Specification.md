@@ -36,9 +36,9 @@ resolution                              : 0.1 V
 ```
 continuous                              : 3 A RMS
 peak (full range)                       : 20 A
-peak (low range)                        : 0.3 A
-accuracy (full range)                   : ± 1 % of reading + 0.010 A
-accuracy (low range)                    : ± 1 % of reading + 0.001 A
+peak (low range)                        : 0.4 A
+accuracy (full range)                   : ± 1 % of reading + 0.0020 A
+accuracy (low range)                    : ± 1 % of reading + 0.0001 A
 resolution                              : 0.001 A
 shunt resistance thermal coefficient    : 50 ppm /degree C
 ```
@@ -46,7 +46,7 @@ shunt resistance thermal coefficient    : 50 ppm /degree C
 ## Power, VAR and VA
 ```
 continuous (230V systems)               : 650 VA
-accuracy (full range)                   : -4 % / +1 % of reading + 0.20 VA
+accuracy (full range)                   : -4 % / +1 % of reading + 0.50 VA
 accuracy (low range)                    : -4 % / +1 % of reading + 0.01 VA
 resolution                              : 0.01 VA
 ```
