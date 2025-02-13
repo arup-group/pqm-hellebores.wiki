@@ -1,88 +1,88 @@
 ## Electrical supply
 ```
-voltage                                 : 230 V AC
-frequency                               : 50 Hz
-supply fuse                             : 3.15A type T ceramic cartridge
+Voltage                                 : 230 V AC
+Frequency                               : 50 Hz
+Supply fuse                             : 3.15A type T ceramic cartridge
 ```
 
 ## ADC
 ```
-channels                                : 4
-resolution                              : 16 bits
-sample rate                             : 7812.5 Sa/second synchronous all channels
+Channels                                : 4
+Resolution                              : 16 bits
+Sample rate                             : 7812.5 Sa/second synchronous all channels
 ```
 
 ## Display
 ```
-resolution                              : 800 x 480 pixels IPS
-control                                 : capacitive touch
-update rate                             : up to 70 waveform updates/second
-measurements                            : 1 update/second
+Resolution                              : 800 x 480 pixels IPS
+Control                                 : capacitive touch
+Update rate                             : up to 70 waveform updates/second
+Measurements                            : 1 update/second
 ```
 
 ## Services
 ```
-operating system                        : Raspberry Pi OS (32 bit Debian 12 'bookworm')
-network                                 : Wifi
-software update                         : OTA Github
-time service                            : NTP server pool
-remote access                           : SSH, VNC
-measurement log file                    : 1 update/second, CSV format
-file transfer                           : Wifi+SCP or Bluetooth
-keyboard                                : Virtual on-screen or Bluetooth
+Operating system                        : Raspberry Pi OS (32 bit Debian 12 'bookworm')
+Network                                 : Wifi
+Software update                         : OTA Github
+Time service                            : NTP server pool
+Remote access                           : SSH, VNC
+Measurement log file                    : 1 update/second, CSV format
+File transfer                           : Wifi+SCP or Bluetooth
+Keyboard                                : Virtual on-screen or Bluetooth
 ```
 
 ## Voltage
 ```
-peak                                    : 450 V
-uncertainty                             : ± 1 % of reading
+Peak                                    : 450 V
+Uncertainty                             : ± 1 % of reading
 resolution                              : 0.1 V
 ```
 
 ## Current
 ```
-continuous                              : 3 A RMS
-peak (full range)                       : 20 A
-peak (low range)                        : 0.4 A
-uncertainty (full range)                : ± 1 % of reading + 0.002 A
-uncertainty (low range)                 : ± 1 % of reading
-resolution                              : 0.001 A
-shunt resistance thermal coefficient    : 50 ppm /degree C
+Continuous                              : 3 A RMS
+Peak (full range)                       : 20 A
+Peak (low range)                        : 0.4 A
+Uncertainty (full range)                : ± 1 % of reading + 0.002 A
+Uncertainty (low range)                 : ± 1 % of reading
+Resolution                              : 0.001 A
+Shunt resistance thermal coefficient    : 50 ppm /degree C
 ```
 
 ## Power
 ```
-continuous (230V systems)               : 650 W
-uncertainty (full range)                : -4 % / +1 % of reading + 0.03 W
-uncertainty (low range)                 : -4 % / +1 % of reading + 0.003 W
-resolution                              : 0.01 W
+Continuous (230V systems)               : 650 W
+Uncertainty (full range)                : -4 % / +1 % of reading + 0.03 W
+Uncertainty (low range)                 : -4 % / +1 % of reading + 0.003 W
+Resolution                              : 0.01 W
 ```
 
 ## Reactive and apparent power
 ```
-continuous (230V systems)               : 650 VA
-uncertainty (full range)                : -4 % / +1 % of reading + 0.30 VAR/VA
-uncertainty (low range)                 : -4 % / +1 % of reading + 0.03 VAR/VA
-resolution                              : 0.01 VAR/VA
+Continuous (230V systems)               : 650 VA
+Uncertainty (full range)                : -4 % / +1 % of reading + 0.30 VAR/VA
+Uncertainty (low range)                 : -4 % / +1 % of reading + 0.03 VAR/VA
+Resolution                              : 0.01 VAR/VA
 ```
 
 ## Earth leakage
 ```
-peak                                    : 10 mA
-uncertainty                             : ± 2 % of reading + 0.010 mA
-resolution                              : 0.001 mA
+Peak                                    : 10 mA
+Uncertainty                             : ± 2 % of reading + 0.010 mA
+Resolution                              : 0.001 mA
 ```
 
 ## Frequency
 ```
-uncertainty                             : ± 0.005 Hz
-resolution                              : 0.01 Hz
+Uncertainty                             : ± 0.005 Hz
+Resolution                              : 0.01 Hz
 ```
 
 ## Power quality
 ```
-power factor                            : ± 3 % of reading
-crest factor                            : ± 3 % of reading
+Power factor                            : ± 3 % of reading
+Crest factor                            : ± 3 % of reading
 THD(v)                                  : ± 5 % of reading
 THD(i)                                  : ± 5 % of reading
 Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 20% (h24+) of reading
@@ -90,14 +90,14 @@ Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 
 
 ## Energy
 ```
-uncertainty                             : -4 % / +1 % of reading
-resolution                              : 0.001 Wh
+Uncertainty                             : -4 % / +1 % of reading
+Resolution                              : 0.001 Wh
 ```
 
 ## Reactive and apparent energy
 ```
-uncertainty                             : -4 % / +1 % of reading
-resolution                              : 0.001 VARh/VAh
+Uncertainty                             : -4 % / +1 % of reading
+Resolution                              : 0.001 VARh/VAh
 ```
 
 Notes:
