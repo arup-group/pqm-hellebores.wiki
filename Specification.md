@@ -28,7 +28,7 @@ keyboard                                : Virtual on-screen or Bluetooth
 ## Voltage
 ```
 peak                                    : 450 V
-accuracy                                : ± 1 % of reading
+uncertainty                             : ± 1 % of reading
 resolution                              : 0.1 V
 ```
 
@@ -37,8 +37,8 @@ resolution                              : 0.1 V
 continuous                              : 3 A RMS
 peak (full range)                       : 20 A
 peak (low range)                        : 0.4 A
-accuracy (full range)                   : ± 1 % of reading + 0.002 A
-accuracy (low range)                    : ± 1 % of reading
+uncertainty (full range)                : ± 1 % of reading + 0.002 A
+uncertainty (low range)                 : ± 1 % of reading
 resolution                              : 0.001 A
 shunt resistance thermal coefficient    : 50 ppm /degree C
 ```
@@ -46,29 +46,29 @@ shunt resistance thermal coefficient    : 50 ppm /degree C
 ## Power
 ```
 continuous (230V systems)               : 650 W
-accuracy (full range)                   : -4 % / +1 % of reading + 0.03 W
-accuracy (low range)                    : -4 % / +1 % of reading + 0.003 W
+uncertainty (full range)                : -4 % / +1 % of reading + 0.03 W
+uncertainty (low range)                 : -4 % / +1 % of reading + 0.003 W
 resolution                              : 0.01 W
 ```
 
 ## Reactive and apparent power (VAR and VA)
 ```
 continuous (230V systems)               : 650 VA
-accuracy (full range)                   : -4 % / +1 % of reading + 0.30 VA
-accuracy (low range)                    : -4 % / +1 % of reading + 0.03 VA
+uncertainty (full range)                : -4 % / +1 % of reading + 0.30 VA
+uncertainty (low range)                 : -4 % / +1 % of reading + 0.03 VA
 resolution                              : 0.01 VA
 ```
 
 ## Earth leakage
 ```
 peak                                    : 10 mA
-accuracy                                : ± 2 % of reading + 0.010 mA
+uncertainty                             : ± 2 % of reading + 0.010 mA
 resolution                              : 0.001 mA
 ```
 
 ## Frequency
 ```
-accuracy                                : ± 0.005 Hz
+uncertainty                             : ± 0.005 Hz
 resolution                              : 0.01 Hz
 ```
 
@@ -80,9 +80,10 @@ THD(v)                                  : ± 5 % of reading
 THD(i)                                  : ± 5 % of reading
 Harmonic coefficients                   : ± 3 % (h0 to h11), 5 % (h12 to h23), 20% (h24+) of reading
 ```
+
 Notes:
 
-1. Power quality (current) measurements are valid where device-under-test has peak instantaneous current in the range 0.2-10.0 A (full range) or 0.02-0.4 A (low range).
+1. Power quality (current) uncertainties are valid where device-under-test has peak instantaneous current in the range 0.2-10.0 A (full range) or 0.02-0.4 A (low range).
 2. There is a small offset current and apparent power due to noise in the current measurement channel. When taking measurements of low power devices, this error can be minimised by using the 'low range' setting.
 3. The shunt resistors, by-pass diodes and NTC thermistor are wired in series with the load and introduce some ‘voltage drop’ at the device-under-test. This is allowed for in a wider error band for power measurement. 
 4. There is an offset earth leakage current due to stray effects in the measurement circuit and capacitance in the measurement cable. The offset current can be found by unplugging the device-under-test.
