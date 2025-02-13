@@ -1,7 +1,7 @@
 ## ADC
 ```
 channels                                : 4
-resolution                              : 16 bits (15 bits usable)
+resolution                              : 16 bits
 sample rate                             : 7812.5 Sa/second synchronous all channels
 ```
 
@@ -9,8 +9,8 @@ sample rate                             : 7812.5 Sa/second synchronous all chann
 ```
 resolution                              : 800 x 480 pixels IPS
 control                                 : capacitive touch
-update rate                             : up to 70 waveform updates/second, zero blind time
-measurements                            : 1 update/second in background
+update rate                             : up to 70 waveform updates/second
+measurements                            : 1 update/second
 ```
 
 ## Services
@@ -37,23 +37,25 @@ resolution                              : 0.1 V
 continuous                              : 3 A RMS
 peak (full range)                       : 20 A
 peak (low range)                        : 0.4 A
-accuracy (full range)                   : ± 1 % of reading + 0.0020 A
-accuracy (low range)                    : ± 1 % of reading + 0.0001 A
+accuracy (full range)                   : ± 1 % of reading + 0.002 A
+accuracy (low range)                    : ± 1 % of reading
 resolution                              : 0.001 A
 shunt resistance thermal coefficient    : 50 ppm /degree C
 ```
 
 ## Power
+```
 continuous (230V systems)               : 650 W
-accuracy (full range)                   : -4 % / +1 % of reading + 0.020 VA
-accuracy (low range)                    : -4 % / +1 % of reading + 0.001 VA
-resolution                              : 0.01 VA
+accuracy (full range)                   : -4 % / +1 % of reading + 0.03 W
+accuracy (low range)                    : -4 % / +1 % of reading + 0.003 W
+resolution                              : 0.01 W
+```
 
 ## VAR and VA
 ```
 continuous (230V systems)               : 650 VA
-accuracy (full range)                   : -4 % / +1 % of reading + 0.400 VA
-accuracy (low range)                    : -4 % / +1 % of reading + 0.020 VA
+accuracy (full range)                   : -4 % / +1 % of reading + 0.30 VA
+accuracy (low range)                    : -4 % / +1 % of reading + 0.03 VA
 resolution                              : 0.01 VA
 ```
 
