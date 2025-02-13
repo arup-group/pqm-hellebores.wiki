@@ -51,7 +51,7 @@ accuracy (low range)                    : -4 % / +1 % of reading + 0.003 W
 resolution                              : 0.01 W
 ```
 
-## VAR and VA
+## Reactive and apparent power (VAR and VA)
 ```
 continuous (230V systems)               : 650 VA
 accuracy (full range)                   : -4 % / +1 % of reading + 0.30 VA
